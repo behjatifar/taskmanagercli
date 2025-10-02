@@ -1,0 +1,13 @@
+hey there , hope you feel great 
+
+for get Available commands
+./taskmanager -help
+
+Available Commands:
+  Add         Add a new task
+  completion  Generate the autocompletion script for the specified shell
+  delete      Delete a task
+  done        Mark a task as done
+  help        Help about any command
+  list        List All tasks
+  
